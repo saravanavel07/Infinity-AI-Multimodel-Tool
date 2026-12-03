@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-deep-navy: #071426;
+  --color-dark-navy: #0B1930;
+  --color-near-black: #080B12;
+  --color-panel: #101A2B;
+  --color-border-subtle: #25344A;
+  --color-accent-blue: #397BFF;
+  --color-text-secondary: #A6B2C5;
+  --color-text-primary: #F4F6FA;
+}
+
+@layer base {
+  html, body {
+    background-color: #080B12;
+    color: #F4F6FA;
+    font-family: var(--font-sans);
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: #397BFF;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes infinity-dash {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -120;
+  }
+}
+
+.infinity-flow {
+  stroke-dasharray: 96 24;
+  animation: infinity-dash 4.5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .infinity-flow {
+    animation: none;
+    stroke-dasharray: none;
+  }
+}
+
+/* Subtle enterprise scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080B12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #25344A;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #397BFF;
+}
+
+/* Markdown prose formatting inside dark navy workspace */
+.infinity-prose {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #F4F6FA;
+}
+
+.infinity-prose h1,
+.infinity-prose h2,
+.infinity-prose h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: #F4F6FA;
+  margin-top: 1.15em;
+  margin-bottom: 0.45em;
+}
+
+.infinity-prose h1 { font-size: 1.25rem; }
+.infinity-prose h2 { font-size: 1.1rem; }
+.infinity-prose h3 { font-size: 1rem; }
+
+.infinity-prose p {
+  margin-bottom: 0.75em;
+}
+
+.infinity-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.infinity-prose ul,
+.infinity-prose ol {
+  margin: 0.5em 0 0.85em 1.25em;
+}
+
+.infinity-prose ul { list-style-type: disc; }
+.infinity-prose ol { list-style-type: decimal; }
+
+.infinity-prose li {
+  margin-bottom: 0.3em;
+}
+
+.infinity-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.85em 0;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.infinity-prose th,
+.infinity-prose td {
+  border: 1px solid #25344A;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.infinity-prose th {
+  background-color: #0B1930;
+  color: #F4F6FA;
+  font-weight: 600;
+}
+
+.infinity-prose tr:nth-child(even) td {
+  background-color: rgba(11, 25, 48, 0.45);
+}
+
+.infinity-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  background-color: #071426;
+  border: 1px solid #25344A;
+  padding: 0.12em 0.35em;
+  border-radius: 4px;
+  color: #D7E5FF;
+}
+
+.infinity-prose pre {
+  background-color: #071426;
+  border: 1px solid #25344A;
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  overflow-x: auto;
+  margin: 0.75em 0;
+}
+
+.infinity-prose pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 0.825rem;
+  color: #E2EBFA;
+}
+
+.infinity-prose blockquote {
+  border: 1px solid #25344A;
+  background-color: rgba(11, 25, 48, 0.5);
+  border-radius: 6px;
+  padding: 0.65rem 0.9rem;
+  margin: 0.75em 0;
+  color: #A6B2C5;
+}
+
+.infinity-prose a {
+  color: #6CA0FF;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

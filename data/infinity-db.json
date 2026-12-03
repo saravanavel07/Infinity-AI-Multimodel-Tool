@@ -1,0 +1,530 @@
+{
+  "adminClaimedHash": null,
+  "users": [],
+  "conversations": [
+    {
+      "id": "5c2d368c-4e57-42c0-9760-d5183122f366",
+      "userId": "ws_707800d4-71f",
+      "title": "Give a concise two-sentence overview of INFINITY AI.",
+      "model": "gemini-3.1-flash-lite",
+      "responseMode": "detailed",
+      "messages": [
+        {
+          "id": "0288e23b-e6d8-4c80-a9a5-246ec02c59de",
+          "role": "user",
+          "content": "Give a concise two-sentence overview of INFINITY AI.",
+          "createdAt": "2026-12-03T05:00:27.466Z"
+        },
+        {
+          "id": "5064d339-103d-4272-92c2-4c257e69557f",
+          "role": "assistant",
+          "content": "INFINITY AI is an enterprise intelligence platform designed to centralize organizational data and deliver precise, actionable insights. By leveraging advanced data synthesis and analytical tools, it empowers businesses to optimize decision-making and enhance operational efficiency.",
+          "createdAt": "2026-12-03T05:00:28.020Z",
+          "model": "gemini-3.1-flash-lite",
+          "intent": "conversational",
+          "agentUsed": "Conversational Engine",
+          "citations": [],
+          "executionSummary": [
+            {
+              "stage": "Input Processing",
+              "status": "completed",
+              "detail": "Normalized query (text modalities).",
+              "durationMs": 0
+            },
+            {
+              "stage": "Intent & Context",
+              "status": "completed",
+              "detail": "Intent: \"conversational\" · Retrieved 0 memory vector(s).",
+              "durationMs": 1
+            },
+            {
+              "stage": "Model Selection",
+              "status": "completed",
+              "detail": "Routed to Gemini Flash Lite (General) (3 compatible model(s)).",
+              "durationMs": 0
+            },
+            {
+              "stage": "Provider Health",
+              "status": "completed",
+              "detail": "Gemini Flash Lite (General) circuit CLOSED · ready.",
+              "durationMs": 0
+            },
+            {
+              "stage": "Agent Execution (Conversational Engine)",
+              "status": "completed",
+              "detail": "Generated response via gemini-3.1-flash-lite.",
+              "durationMs": 423
+            },
+            {
+              "stage": "Response Validation",
+              "status": "completed",
+              "detail": "Response passed completeness and structural validation.",
+              "durationMs": 0
+            },
+            {
+              "stage": "Final Response",
+              "status": "completed",
+              "detail": "Persisted checkpoint and finalized output.",
+              "durationMs": 0
+            }
+          ],
+          "validation": {
+            "passed": true,
+            "groundedness": "general_knowledge",
+            "notes": "Response passed completeness and structural validation."
+          }
+        }
+      ],
+      "createdAt": "2026-12-03T05:00:27.466Z",
+      "updatedAt": "2026-12-03T05:00:28.020Z",
+      "lastCheckpointStage": "Final Response"
+    },
+    {
+      "id": "3322b599-8e37-47f9-a05b-a5d23850b46e",
+      "userId": "ws_a75c65c2-2cd",
+      "title": "Say OK in 3 words.",
+      "model": "gemini-3.1-flash-lite",
+      "responseMode": "detailed",
+      "messages": [
+        {
+          "id": "285d499a-3610-4d0c-b680-77bf9b45bdb7",
+          "role": "user",
+          "content": "Say OK in 3 words.",
+          "createdAt": "2026-12-03T05:00:19.129Z"
+        },
+        {
+          "id": "034dbfa5-df71-4b40-8bac-0e07c420c2db",
+          "role": "assistant",
+          "content": "That is OK.",
+          "createdAt": "2026-12-03T05:00:20.476Z",
+          "model": "gemini-3.1-flash-lite",
+          "intent": "conversational",
+          "agentUsed": "Conversational Engine",
+          "citations": [],
+          "executionSummary": [
+            {
+              "stage": "Input Processing",
+              "status": "completed",
+              "detail": "Normalized query (text modalities).",
+              "durationMs": 0
+            },
+            {
+              "stage": "Intent & Context",
+              "status": "completed",
+              "detail": "Intent: \"conversational\" · Retrieved 0 memory vector(s).",
+              "durationMs": 1
+            },
+            {
+              "stage": "Model Selection",
+              "status": "completed",
+              "detail": "Routed to Gemini Flash Lite (General) (3 compatible model(s)).",
+              "durationMs": 1
+            },
+            {
+              "stage": "Provider Health",
+              "status": "completed",
+              "detail": "Gemini Flash Lite (General) circuit CLOSED · ready.",
+              "durationMs": 0
+            },
+            {
+              "stage": "Agent Execution (Conversational Engine)",
+              "status": "completed",
+              "detail": "Generated response via gemini-3.1-flash-lite.",
+              "durationMs": 675
+            },
+            {
+              "stage": "Response Validation",
+              "status": "retried",
+              "detail": "Generated response was too brief or empty.",
+              "durationMs": 0
+            },
+            {
+              "stage": "Agent Execution (Conversational Engine)",
+              "status": "completed",
+              "detail": "Generated response via gemini-3.1-flash-lite.",
+              "durationMs": 641
+            },
+            {
+              "stage": "Response Validation",
+              "status": "retried",
+              "detail": "Generated response was too brief or empty.",
+              "durationMs": 0
+            },
+            {
+              "stage": "Final Response",
+              "status": "completed",
+              "detail": "Persisted checkpoint and finalized output.",
+              "durationMs": 0
+            }
+          ],
+          "validation": {
+            "passed": false,
+            "groundedness": "general_knowledge",
+            "notes": "Generated response was too brief or empty."
+          }
+        }
+      ],
+      "createdAt": "2026-12-03T05:00:19.129Z",
+      "updatedAt": "2026-12-03T05:00:20.476Z",
+      "lastCheckpointStage": "Final Response"
+    },
+    {
+      "id": "063d415b-ab0f-4434-be24-cce95fad6496",
+      "userId": "ws_a75c65c2-2cd",
+      "title": "Reply in one short sentence confirming INFINITY AI General API i",
+      "model": "gemini-3.1-flash-lite",
+      "responseMode": "detailed",
+      "messages": [
+        {
+          "id": "7509db1d-b3a9-4f83-a4b0-ca9d600f6445",
+          "role": "user",
+          "content": "Reply in one short sentence confirming INFINITY AI General API is operational.",
+          "createdAt": "2026-12-03T05:00:16.590Z"
+        },
+        {
+          "id": "01754c5c-b993-41ec-9d6d-52dda0f516ea",
+          "role": "assistant",
+          "content": "The INFINITY AI General API is currently operational.",
+          "createdAt": "2026-12-03T05:00:19.120Z",
+          "model": "gemini-3.1-flash-lite",
+          "intent": "coding",
+          "agentUsed": "Coding Agent",
+          "citations": []
+        }
+      ],
+      "createdAt": "2026-12-03T05:00:16.590Z",
+      "updatedAt": "2026-12-03T05:00:19.120Z"
+    },
+    {
+      "id": "4b60c1a6-281b-4e30-84ba-25e2c68e0697",
+      "userId": "ws_5720f95c-86c",
+      "title": "Say hello in 3 words.",
+      "model": "gemini-4-hydrogen",
+      "responseMode": "concise",
+      "messages": [
+        {
+          "id": "701d4c41-4d2d-42f3-9c36-9000f22d58ca",
+          "role": "user",
+          "content": "Say hello in 3 words.",
+          "createdAt": "2026-12-03T04:57:57.548Z"
+        }
+      ],
+      "createdAt": "2026-12-03T04:57:57.548Z",
+      "updatedAt": "2026-12-03T04:57:57.548Z"
+    },
+    {
+      "id": "687b70a4-8eb1-407b-945a-d91ba24a0a9d",
+      "userId": "ws_5720f95c-86c",
+      "title": "Say hello in 3 words.",
+      "model": "gemini-3.1-flash-lite",
+      "responseMode": "concise",
+      "messages": [
+        {
+          "id": "8d7bdb37-bb11-4aef-99b6-673d45bc8d2a",
+          "role": "user",
+          "content": "Say hello in 3 words.",
+          "createdAt": "2026-12-03T04:57:55.508Z"
+        },
+        {
+          "id": "f60cb92a-961a-44d5-8637-cabd29fe86c0",
+          "role": "assistant",
+          "content": "Hello, I'm INFINITY.",
+          "createdAt": "2026-12-03T04:57:57.529Z",
+          "model": "gemini-3.1-flash-lite",
+          "intent": "conversational",
+          "agentUsed": "Conversational Engine",
+          "citations": [],
+          "executionSummary": [
+            {
+              "stage": "Input Processing",
+              "status": "completed",
+              "detail": "Normalized query (text modalities).",
+              "durationMs": 0
+            },
+            {
+              "stage": "Intent & Context",
+              "status": "completed",
+              "detail": "Intent: \"conversational\" · Retrieved 0 memory vector(s).",
+              "durationMs": 1253
+            },
+            {
+              "stage": "Model Selection",
+              "status": "completed",
+              "detail": "Routed to Gemini Flash Lite (3 compatible model(s)).",
+              "durationMs": 2
+            },
+            {
+              "stage": "Provider Health",
+              "status": "completed",
+              "detail": "Gemini Flash Lite circuit CLOSED · ready.",
+              "durationMs": 0
+            },
+            {
+              "stage": "Agent Execution (Conversational Engine)",
+              "status": "completed",
+              "detail": "Generated response via gemini-3.1-flash-lite.",
+              "durationMs": 711
+            },
+            {
+              "stage": "Response Validation",
+              "status": "completed",
+              "detail": "Response passed completeness and structural validation.",
+              "durationMs": 0
+            },
+            {
+              "stage": "Final Response",
+              "status": "completed",
+              "detail": "Persisted checkpoint and finalized output.",
+              "durationMs": 0
+            }
+          ],
+          "validation": {
+            "passed": true,
+            "groundedness": "general_knowledge",
+            "notes": "Response passed completeness and structural validation."
+          }
+        }
+      ],
+      "createdAt": "2026-12-03T04:57:55.508Z",
+      "updatedAt": "2026-12-03T04:57:57.529Z",
+      "lastCheckpointStage": "Final Response"
+    },
+    {
+      "id": "fa52cff8-90b7-4dbf-8d2f-272d5618fccd",
+      "userId": "ws_8b03a5e4-615",
+      "title": "Reply with a single short sentence confirming INFINITY AI is onl",
+      "model": "gemini-4-hydrogen",
+      "responseMode": "concise",
+      "messages": [
+        {
+          "id": "afc9f57a-71d7-457b-ba09-78a4233eed8d",
+          "role": "user",
+          "content": "Reply with a single short sentence confirming INFINITY AI is online.",
+          "createdAt": "2026-12-03T04:55:40.201Z"
+        },
+        {
+          "id": "fd43aaa7-2228-4b98-9e9d-c83d9c1404d2",
+          "role": "assistant",
+          "content": "INFINITY AI is online.",
+          "createdAt": "2026-12-03T04:55:52.346Z",
+          "model": "gemini-4-hydrogen",
+          "intent": "conversational",
+          "agentUsed": "Conversational Engine",
+          "citations": [],
+          "executionSummary": [
+            {
+              "stage": "Input Processing",
+              "status": "completed",
+              "detail": "Normalized query (text modalities).",
+              "durationMs": 2
+            },
+            {
+              "stage": "Intent & Context",
+              "status": "completed",
+              "detail": "Intent: \"conversational\" · Retrieved 0 memory vector(s).",
+              "durationMs": 854
+            },
+            {
+              "stage": "Model Selection",
+              "status": "completed",
+              "detail": "Routed to Gemini 4 Flash (3 compatible model(s)).",
+              "durationMs": 1
+            },
+            {
+              "stage": "Provider Health",
+              "status": "completed",
+              "detail": "Gemini 4 Flash circuit CLOSED · ready.",
+              "durationMs": 1
+            },
+            {
+              "stage": "Agent Execution (Conversational Engine)",
+              "status": "completed",
+              "detail": "Generated response via gemini-4-hydrogen.",
+              "durationMs": 11204
+            },
+            {
+              "stage": "Response Validation",
+              "status": "completed",
+              "detail": "Response passed completeness and structural validation.",
+              "durationMs": 0
+            },
+            {
+              "stage": "Final Response",
+              "status": "completed",
+              "detail": "Persisted checkpoint and finalized output.",
+              "durationMs": 0
+            }
+          ],
+          "validation": {
+            "passed": true,
+            "groundedness": "general_knowledge",
+            "notes": "Response passed completeness and structural validation."
+          }
+        }
+      ],
+      "createdAt": "2026-12-03T04:55:40.201Z",
+      "updatedAt": "2026-12-03T04:55:52.346Z",
+      "lastCheckpointStage": "Final Response"
+    },
+    {
+      "id": "3ee64470-cf9f-4559-9f3f-8b863c744b54",
+      "userId": "ws_a1f0b056-271",
+      "title": "Reply with a single short sentence confirming INFINITY AI is onl",
+      "model": "gemini-4-hydrogen",
+      "responseMode": "concise",
+      "messages": [
+        {
+          "id": "6e79d010-81c5-4208-9469-9b366a0f28fe",
+          "role": "user",
+          "content": "Reply with a single short sentence confirming INFINITY AI is online.",
+          "createdAt": "2026-12-03T04:55:09.079Z"
+        }
+      ],
+      "createdAt": "2026-12-03T04:55:09.079Z",
+      "updatedAt": "2026-12-03T04:55:09.079Z"
+    }
+  ],
+  "memories": [],
+  "files": [],
+  "evaluations": [
+    {
+      "id": "8f0902a7-4407-4f31-afc4-692330c75e74",
+      "userId": "ws_707800d4-71f",
+      "conversationId": "5c2d368c-4e57-42c0-9760-d5183122f366",
+      "query": "Give a concise two-sentence overview of INFINITY AI.",
+      "model": "gemini-3.1-flash-lite",
+      "intent": "conversational",
+      "agentUsed": "Conversational Engine",
+      "latencyMs": 534,
+      "validationPassed": true,
+      "groundedness": "general_knowledge",
+      "toolSuccess": true,
+      "createdAt": "2026-12-03T05:00:28.020Z"
+    },
+    {
+      "id": "c2bf183f-5e96-4824-b340-55a49085fd02",
+      "userId": "ws_a75c65c2-2cd",
+      "conversationId": "3322b599-8e37-47f9-a05b-a5d23850b46e",
+      "query": "Say OK in 3 words.",
+      "model": "gemini-3.1-flash-lite",
+      "intent": "conversational",
+      "agentUsed": "Conversational Engine",
+      "latencyMs": 1346,
+      "validationPassed": false,
+      "groundedness": "general_knowledge",
+      "toolSuccess": true,
+      "createdAt": "2026-12-03T05:00:20.476Z"
+    },
+    {
+      "id": "3764948f-df8e-4c83-a5d1-a886a7719eba",
+      "userId": "ws_5720f95c-86c",
+      "conversationId": "687b70a4-8eb1-407b-945a-d91ba24a0a9d",
+      "query": "Say hello in 3 words.",
+      "model": "gemini-3.1-flash-lite",
+      "intent": "conversational",
+      "agentUsed": "Conversational Engine",
+      "latencyMs": 2019,
+      "validationPassed": true,
+      "groundedness": "general_knowledge",
+      "toolSuccess": true,
+      "createdAt": "2026-12-03T04:57:57.529Z"
+    },
+    {
+      "id": "771f73b9-ce48-4e0a-88c0-397207eb064e",
+      "userId": "ws_8b03a5e4-615",
+      "conversationId": "fa52cff8-90b7-4dbf-8d2f-272d5618fccd",
+      "query": "Reply with a single short sentence confirming INFINITY AI is online.",
+      "model": "gemini-4-hydrogen",
+      "intent": "conversational",
+      "agentUsed": "Conversational Engine",
+      "latencyMs": 12142,
+      "validationPassed": true,
+      "groundedness": "general_knowledge",
+      "toolSuccess": true,
+      "createdAt": "2026-12-03T04:55:52.346Z"
+    }
+  ],
+  "approvals": [],
+  "auditLogs": [
+    {
+      "id": "b008e88f-98ae-4fdf-8d60-20abfa9018a8",
+      "userId": "ws_707800d4-71f",
+      "action": "auth.workspace_session",
+      "resource": "session",
+      "status": "ok",
+      "timestamp": "2026-12-03T05:00:27.287Z"
+    },
+    {
+      "id": "c3aef85d-c704-4e08-9f74-156a6362d087",
+      "userId": "ws_a75c65c2-2cd",
+      "action": "auth.workspace_session",
+      "resource": "session",
+      "status": "ok",
+      "timestamp": "2026-12-03T05:00:16.584Z"
+    },
+    {
+      "id": "8e5b3103-aeac-4e93-a39b-2b0ceb6cc7b1",
+      "userId": "ws_5720f95c-86c",
+      "action": "chat.stream",
+      "resource": "4b60c1a6-281b-4e30-84ba-25e2c68e0697",
+      "status": "error",
+      "timestamp": "2026-12-03T04:58:27.556Z"
+    },
+    {
+      "id": "522b4e85-2528-45ce-a67d-e03faaf2fc67",
+      "userId": "ws_5720f95c-86c",
+      "action": "auth.workspace_session",
+      "resource": "session",
+      "status": "ok",
+      "timestamp": "2026-12-03T04:57:55.466Z"
+    },
+    {
+      "id": "48ea3ca3-6163-410f-a706-cf0f0e048e53",
+      "userId": "ws_8b03a5e4-615",
+      "action": "auth.workspace_session",
+      "resource": "session",
+      "status": "ok",
+      "timestamp": "2026-12-03T04:55:40.066Z"
+    },
+    {
+      "id": "f9f83f4f-b303-409a-a68a-6f48ab1811f8",
+      "userId": "ws_a1f0b056-271",
+      "action": "chat.stream",
+      "resource": "3ee64470-cf9f-4559-9f3f-8b863c744b54",
+      "status": "error",
+      "timestamp": "2026-12-03T04:55:34.099Z"
+    },
+    {
+      "id": "0c3dd1b2-47f7-4df7-a41a-8da5f14451b0",
+      "userId": "ws_a1f0b056-271",
+      "action": "auth.workspace_session",
+      "resource": "session",
+      "status": "ok",
+      "timestamp": "2026-12-03T04:55:09.040Z"
+    },
+    {
+      "id": "43e80228-6c54-48f3-9704-2c617de1d3f5",
+      "userId": "ws_40625856-090",
+      "action": "auth.workspace_session",
+      "resource": "session",
+      "status": "ok",
+      "timestamp": "2026-12-03T04:41:25.600Z"
+    },
+    {
+      "id": "2103f015-90c1-4d56-a28d-c8cd981af125",
+      "userId": "ws_5a741ebb-cc9",
+      "action": "agent.sandbox_js",
+      "resource": "vm_sandbox",
+      "status": "ok",
+      "timestamp": "2026-12-03T04:30:01.942Z"
+    },
+    {
+      "id": "377234f9-fbb1-4ae3-afde-05e1c2f851e1",
+      "userId": "ws_5a741ebb-cc9",
+      "action": "auth.workspace_session",
+      "resource": "session",
+      "status": "ok",
+      "timestamp": "2026-12-03T04:30:01.879Z"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "INFINITY AI",
+  "description": "Intelligence Without Boundaries. Multimodal intelligence and LangGraph agentic orchestration platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
